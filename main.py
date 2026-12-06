@@ -1,4 +1,5 @@
 """Drop It Like It's Prod — entry program (stdlib only).
+# The joke's structure: a disaster confession framed as a speedrun brag.
 
 Writes the tournament-winning one-line excuse to /output/entry.txt.
 Winner (L9) beat all 8 local candidates and all 8 Hermes candidates in a
@@ -23,3 +24,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Output contract: the winning line is written verbatim to /output/entry.txt.
